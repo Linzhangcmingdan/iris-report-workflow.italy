@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/examples/
+!/examples/annual.csv
+!/iris-italy-review/
+!/iris-italy-review/SKILL.md
+!/iris-italy-review/agents/
+!/iris-italy-review/agents/openai.yaml
+!/iris-italy-review/references/
+!/iris-italy-review/references/*.md
+!/iris-italy-review/scripts/
+!/iris-italy-review/scripts/*.py

@@ -1,0 +1,3 @@
+year,export_mwh,green_mwh,gray_mwh,curtail_mwh,pv_price,green_price,gray_spread,gross_eur,purchase_eur,other_eur,total_eur
+1,10,2,3,2,80,120,40,850,90,0,760
+2,8,0,0,2,70,,,560,0,10,570

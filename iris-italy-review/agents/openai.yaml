@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书上会表与 IRIS 光储评审"
+  short_description: "按飞书核对意大利光储项目，管理 IRIS 草稿、导出与三方案收益评审"
+  default_prompt: "使用 $iris-italy-review 按我给的飞书统计表逐站建立 IRIS 纯光草稿，查重并回读核验，不启动测算。"
